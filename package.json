@@ -1,0 +1,16 @@
+{
+  "name": "nam-du-kien",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check server.mjs && node --check index.js",
+    "validate": "npm test",
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "version": "9.0.0",
+  "engines": {
+    "node": "24.x"
+  }
+}
